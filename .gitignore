@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+Build/
+*.xcresult
+*.xcarchive
+*.ipa
+xcuserdata/
+*.moved-aside
+*.swp
